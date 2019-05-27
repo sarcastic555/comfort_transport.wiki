@@ -1,5 +1,6 @@
 ## ローカルのウェブブラウザでwebページを確認する方法
-1. 書き手順に基づきDockerを実行する
+1. 以下手順に基づきDockerを実行する
+https://github.com/sarcastic555/comfort_transport/wiki/Docker%E4%BD%BF%E3%81%84%E6%96%B9
 
 2. frameworkを実行
 ```
