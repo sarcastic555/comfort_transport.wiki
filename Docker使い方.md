@@ -1,7 +1,7 @@
 ## Dockerのダウンロード
 ### Macの場合
 [こちら](https://docs.docker.com/docker-for-mac)を参考にダウンロードしてくる。
-アカウントを作る必要あり。
+アカウントを作る必要あり。  
 dockerを実行する時にsudoが必要ない
 ### Ubuntuの場合
 `sudo apt install docker.io` でインストールできる  
